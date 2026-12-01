@@ -11,4 +11,6 @@
 
 <p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=azharaidan2226&show_icons=true&locale=en&layout=compact" alt="azharaidan2226" /></p>
 
+<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=azharaidan2226&show_icons=true&locale=en&layout=compact" alt="azharaidan2226" /></p>
+
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=azharaidan2226&" alt="azharaidan2226" /></p>
